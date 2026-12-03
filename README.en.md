@@ -75,13 +75,14 @@ contents and language.
 
 RTX 5080 (GB203), macOS 26.7.1, [NullMoth driver](https://github.com/nullmoth/nvidia-macos-driver) 3.1 (NVIDIA 620.70.06) / 3.0.4 (nvk fork, two builds)
 and [GeekAudio 2.8.1 rc3](https://github.com/GeekAudio/nvidia-macos-driver/releases/tag/v2.8.1-geekaudio.1-rc3) (with the #479 telemetry).
+Also verified on RTX 4060 Ti (AD106), macOS 26.7.4, GeekAudio 3.0.5 rc2 (NVRM reports 3.0.4, sha256 `45de7035…`).
 
 ## Compatibility
 
 macOS 27 is not supported yet: everything is verified on macOS 15 and 26 only, and on 27 the kext may fail to load or read nothing.
 
-Driver builds tested on an RTX 5080 (GB203) with the
-[NullMoth driver](https://github.com/nullmoth/nvidia-macos-driver):
+Driver builds tested (mostly on an RTX 5080 (GB203) with the
+[NullMoth driver](https://github.com/nullmoth/nvidia-macos-driver); the 3.0.5 rc2 row on an RTX 4060 Ti):
 
 | Driver | Status | Binding table |
 |---|---|---|
@@ -101,6 +102,7 @@ Driver builds tested on an RTX 5080 (GB203) with the
 | 2.9 | ✅ | 2.9 |
 | 3.0 | ✅ | 3.0 |
 | 3.0.4 (nvk) | ✅ | 3.0.4-nvk ×2 |
+| 3.0.5 rc2 (GeekAudio / nvk) | ✅ | 3.0.5rc2-nvk |
 | 3.1 | ✅ | 3.1 |
 
 Upstream 2.8.1 keeps the exact code layout of 2.8 (every entry signature is byte-identical), so both use the
