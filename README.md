@@ -53,13 +53,13 @@ RUSD 是 GSP 固件维护的共享内存，只有驱动能创建，kext 借驱�
 
 RTX 5080（GB203），macOS 26.7.1，[NullMoth 驱动](https://github.com/nullmoth/nvidia-macos-driver) 3.1（NVIDIA 620.70.06）/ 3.0.4（nvk 分支，两个构建），
 以及 [GeekAudio 2.8.1 rc3](https://github.com/GeekAudio/nvidia-macos-driver/releases/tag/v2.8.1-geekaudio.1-rc3)（含 #479 遥测）。
-另在 RTX 4060 Ti（AD106）+ macOS 26.7.4 + GeekAudio 3.0.5 rc2 上生成了绑定表（NVRM 自报 3.0.4，sha256 `45de7035…`），尚未做运行时实测。
+另在 RTX 4060 Ti（AD106）+ macOS 26.7.4 + GeekAudio 3.0.5 rc2 上验证（NVRM 自报 3.0.4，sha256 `45de7035…`）。
 
 ## 兼容性
 
 macOS 27 尚未支持：只在 macOS 15 / 26 上验证过，升级到 27 后 kext 可能加载不上或读不到数据。
 
-已验证的驱动版本（主要在 RTX 5080（GB203）+ [NullMoth 驱动](https://github.com/nullmoth/nvidia-macos-driver) 上；3.0.5 rc2 一行的绑定表在 RTX 4060 Ti 上生成，运行时实测待完成）：
+已验证的驱动版本（主要在 RTX 5080（GB203）+ [NullMoth 驱动](https://github.com/nullmoth/nvidia-macos-driver) 上；3.0.5 rc2 一行在 RTX 4060 Ti 上实测）：
 
 | 驱动版本 | 状态 | 绑定表 |
 |---|---|---|
@@ -79,7 +79,7 @@ macOS 27 尚未支持：只在 macOS 15 / 26 上验证过，升级到 27 后 kex
 | 2.9 | ✅ | 2.9 |
 | 3.0 | ✅ | 3.0 |
 | 3.0.4（nvk） | ✅ | 3.0.4-nvk ×2 |
-| 3.0.5 rc2（GeekAudio / nvk） | 已加表，未实测 | 3.0.5rc2-nvk |
+| 3.0.5 rc2（GeekAudio / nvk） | ✅ | 3.0.5rc2-nvk |
 | 3.1 | ✅ | 3.1 |
 
 **✅** = 实测能用；**未测试** = 升级时跳过、未实测。
